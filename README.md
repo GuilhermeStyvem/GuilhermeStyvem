@@ -21,71 +21,38 @@
 
 ---
 
-## 🧠 Sobre mim
+## Sobre mim
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas** e estou construindo minha carreira em **desenvolvimento de software**, com foco em **Backend**: APIs, lógica de programação e bancos de dados.
+Sou o Guilherme Styvem, de Brasília/DF, estudante do último semestre de **Análise e Desenvolvimento de Sistemas** (CCI Brasília, turno noturno, conclusão prevista para meados de 2027).
 
-Já desenvolvi projetos acadêmicos com **Python, FastAPI, APIs REST, autenticação JWT e SQL Server**, e agora estou me aprofundando em **C# e .NET**.
+Estou construindo minha entrada na área de tecnologia por dois caminhos que se complementam:
 
-Gosto de aprender colocando a mão na massa: não só fazer funcionar, mas entender como organizar melhor o código e a estrutura das aplicações.
+- **Desenvolvimento backend em formação:** APIs REST com Python e FastAPI, autenticação JWT, SQL e organização de projetos — praticados nos projetos acadêmicos abaixo.
+- **Suporte de TI:** familiaridade teórica com montagem e manutenção de computadores, formatação, Windows/Linux e redes básicas, com interesse prático em Linux e hardware.
 
-> 🎯 **Busco minha primeira oportunidade na área de desenvolvimento de software, principalmente em Backend.**
+Busco minha primeira oportunidade em **TI, suporte técnico ou backend júnior/estágio**, onde eu possa aprender com a prática e entregar com responsabilidade.
 
----
+## Tecnologias e ferramentas
 
-## 🛠️ Stack & Ferramentas
+- **Linguagens:** Python, SQL, JavaScript, HTML/CSS
+- **Backend e APIs:** FastAPI, APIs REST, JWT, Pydantic, SQLAlchemy, Swagger/OpenAPI
+- **Bancos de dados:** SQL Server, SQLite
+- **Ferramentas:** Git/GitHub, VS Code, Pacote Office, Linux (estudos e prática pessoal)
+- **Estudando:** C#/.NET e PostgreSQL
 
-<div align="center">
+## Projetos em destaque
 
-**Linguagens**
+| Projeto | O que é | Tecnologias |
+| --- | --- | --- |
+| [GDME Stock](https://github.com/GuilhermeStyvem/gdme-estoque) | Sistema web acadêmico de gestão de estoque, produtos, clientes e pedidos, com autenticação e regras de negócio | Python, FastAPI, SQL Server, JavaScript |
+| [Loja Virtual de Roupas](https://github.com/GuilhermeStyvem/com-rcio-de-roupas) | Backend de loja virtual para praticar APIs REST, CRUD, autenticação e persistência de dados | Python, FastAPI, SQLite, SQLAlchemy, JWT |
+| DOE+ | Aplicativo em equipe de apoio à doação de sangue no DF: unidades de hemoterapia, campanhas e conteúdo educativo | Expo, React Native, TypeScript |
 
-<img src="https://skillicons.dev/icons?i=python,cs,js,html,css" />
+## Contato
 
-**Back-end & APIs**
-
-<img src="https://skillicons.dev/icons?i=fastapi,dotnet" />
-
-**Bancos de dados**
-
-<img src="https://skillicons.dev/icons?i=postgres,sqlite" />
-<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-
-**Ferramentas**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
-
-</div>
-
-**Conceitos que já pratiquei:** REST • CRUD • JWT • Swagger/OpenAPI • Pydantic • SQLAlchemy • modelagem de dados (chaves primárias e estrangeiras) • organização por rotas
-
----
-
-## 🚀 Projetos
-
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| 📦 **[GDME Stock](https://github.com/GuilhermeStyvem/gdme-estoque)** | Sistema web acadêmico de estoque, produtos, clientes e pedidos, com autenticação, movimentações, regras de negócio e documentação Swagger. | `Python` `FastAPI` `SQL Server` `JWT` `JavaScript` |
-| 👕 **[Loja Virtual de Roupas](https://github.com/GuilhermeStyvem/com-rcio-de-roupas)** | Backend de loja virtual para praticar construção e organização de APIs REST, com autenticação e persistência de dados. | `Python` `FastAPI` `SQLite` `SQLAlchemy` `JWT` |
-| 🩸 **DOE+** | Projeto em equipe de apoio à doação de sangue: telas de hemocentros, campanhas, tipos sanguíneos e navegação. Backend e banco planejados para as próximas etapas. | `Interface` `Navegação` `Responsividade` |
-
----
-
-## 📚 Estudando agora
-
-- **C# / .NET:** fundamentos, POO, tratamento de erros e APIs com ASP.NET Core
-- **Backend:** autenticação e autorização, boas práticas, organização de projetos
-- **Banco de dados:** SQL, PostgreSQL, SQL Server e integração com a aplicação
-
-```text
-Lógica → Python → FastAPI + REST → SQL → Projetos Backend → C# + POO → ASP.NET Core → Backend profissional
-                                                              ▲ estou aqui
-```
-
----
-
-## 📫 Contato
-
-📧 guilhermestyvem77@gmail.com  •  💼 [LinkedIn](https://www.linkedin.com/in/guilhermestyvem)  •  🐙 [GitHub](https://github.com/GuilhermeStyvem)
+- E-mail: guilhermestyvem77@gmail.com
+- LinkedIn: https://www.linkedin.com/in/guilhermestyvem
+- Localização: Brasília/DF
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:B71C1C&height=100&section=footer" alt="Rodapé" />
